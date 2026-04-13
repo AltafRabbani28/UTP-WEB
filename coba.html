@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            body {
+                background-color: red;
+                font-family: arial;
+            }
+
+            .rooms {
+                text-align: center;
+                font-family: 'playfair display', serif;
+                margin: 10px;
+            }
+
+            .jeniskamar {
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+                text-align: center;
+            }
+
+            /* Ganti selector img menjadi lebih spesifik */
+            .kamar1 img, .kamar2 img, .kamar3 img {
+                width: 100%;        /* mengikuti lebar card */
+                height: 220px;      /* tinggi sama semua */
+                object-fit: cover;  /* tidak gepeng */
+                border-radius: 10px;
+            }
+
+            .kamar1, .kamar2, .kamar3 {
+                padding: 20px;
+                border-radius: 10px;
+                background-color: white;
+                width: 300px;           /* lebar card tetap */
+                display: flex;          /* biar isi card rapi */
+                flex-direction: column; /* susun vertikal */
+                gap: 10px;              /* jarak antar elemen */
+            }
+
+            button {
+                padding: 8px 20px;
+                cursor: pointer;
+            }
+
+        </style>
+    </head>
+
+    <body>
+        <div class="rooms">
+            <h1>Rooms</h1>
+            <p>Temukan kamar terbaik untuk liburan Anda</p>
+        </div>
+
+        <div class="jeniskamar">
+            <div class="kamar1">
+                <img src="kamar1.jpg" alt="deluxe room">
+                <h2>DELUXE ROOM</h2>
+                <p>2 orang dewasa 2 anak kecil</p>
+                <div class="book">
+                    <button>Book Now</button>
+                </div>
+            </div>
+
+            <div class="kamar2">
+                <img src="kamar2.jpg" alt="premium room">
+                <h2>PREMIUM ROOM</h2>
+                <p>2 orang dewasa 1 anak kecil</p>
+                <div class="book">
+                    <button>Book Now</button>
+                </div>
+            </div>
+
+            <div class="kamar3">
+                <img src="kamar3.jpg" alt="standar room">
+                <h2>Standar ROOM</h2>
+                <p>2 orang dewasa 1 anak kecil</p>
+                <div class="book">
+                    <button>Book Now</button>
+                </div>
+            </div>
+        </div>
+
+    </body>
+</html>

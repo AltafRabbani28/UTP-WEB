@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            background-color: red;
+            font-family: arial;
+            margin: 0;
+        }
+
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgb(100, 20, 20);
+            padding: 1em;
+        }
+
+        .nama{
+            font-size: 27px;
+            font-weight: 600;
+            color:white;
+        }
+
+        .nav-link{
+            display: flex;
+            gap:20px;
+            font-size: 18px;
+        }
+
+        .nav-link a{
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-link a.active{
+            border: 1px solid green;
+            padding: 0.2em 0.7em;
+            border-radius: 999px;
+        }
+
+        .booking {
+            text-align: center;
+            font-family: 'playfair display', serif;
+            margin: 10px;
+        }
+
+        form {
+            background: white;
+            color: black;
+            padding: 20px;
+            width: 300px;
+            margin: 30px auto;
+            border-radius: 10px;
+        }
+
+        input, select {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 8px 20px;
+            border-radius: 999px;
+            background-color: seagreen;
+            color: white;
+            border: none;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 20px;
+            border-top: 1px solid gray;
+            padding-top: 10px;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="nama">
+            Platinum Suites Hotel
+        </div>
+        <div class="nav-link">
+            <a href="index.html">home</a>
+            <a href="kamar.html">kamar</a>
+            <a href="promo.html">promo</a>
+            <a href="booking.html" class="active">booking</a>
+            <a href="contact.html">contact</a>
+        </div>
+    </nav>
+
+    <div class="booking">
+        <h1>Booking</h1>
+        <p>Silakan isi data untuk memesan kamar</p>
+    </div>
+
+    <form>
+        <input type="text" placeholder="Nama">
+        <input type="date">
+        <input type="date">
+
+        <select>
+            <option>Pilih Kamar</option>
+            <option>Deluxe Room</option>
+            <option>Premium Room</option>
+            <option>Standard Room</option>
+        </select>
+
+        <button>Book Now</button>
+    </form>
+
+</body>
+
+<footer>
+    <div class="footer-bottom">
+        <p>© 2026 Platinum Suites Hotel</p>
+    </div>
+</footer>
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            background: red;
+            font-family: arial;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgb(100, 20, 20);
+            padding: 1em;
+        }
+
+        .nama {
+            font-size: 27px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .nav-link {
+            display: flex;
+            gap: 20px;
+            font-size: 18px;
+        }
+
+        .nav-link a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-link a.active {
+            border: 1px solid green;
+            padding: 0.2em 0.7em;
+            border-radius: 999px;
+        }
+
+        .contact {
+            text-align: center;
+            color: white;
+            margin-top: 30px;
+        }
+
+        form {
+            background: white;
+            width: 250px;
+            margin: 20px auto;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        input, textarea {
+            width: 90%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+
+        button {
+            padding: 5px 15px;
+            border-radius: 20px;
+            background: seagreen;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="nama">
+            Platinum Suites Hotel
+        </div>
+
+        <div class="nav-link">
+            <a href="index.html">home</a>
+            <a href="kamar.html">kamar</a>
+            <a href="promo.html">promo</a>
+            <a href="booking.html">booking</a>
+            <a href="contact.html" class="active">contact</a>
+        </div>
+    </nav>
+
+    <div class="contact">
+        <h1>Contact</h1>
+        <p>Silakan kirim pesan</p>
+    </div>
+
+    <form>
+        <input type="text" placeholder="Nama">
+        <input type="email" placeholder="Email">
+        <input type="text" placeholder="No WhatsApp">
+        <textarea placeholder="Pesan"></textarea>
+        <button>Kirim</button>
+    </form>
+
+</body>
+</html>
